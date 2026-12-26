@@ -1,0 +1,19 @@
+{
+  "name": "backendcom",
+  "description": "Deploy websites to hosting on the platform: preview, deploy, run the website's server commands (install, migrate, build), set its environment variables, check, history and rollback, and create the website when asked, through the platform command-line client.",
+  "author": {
+    "name": "backendcom",
+    "url": "https://github.com/backendcom"
+  },
+  "homepage": "https://backend.com",
+  "repository": "https://github.com/backendcom/claude-plugin",
+  "keywords": [
+    "hosting",
+    "deploy",
+    "website",
+    "build",
+    "migrate",
+    "environment variables"
+  ],
+  "version": "0.581.0"
+}

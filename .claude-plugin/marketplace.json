@@ -1,0 +1,11 @@
+{
+  "name": "backendcom",
+  "owner": { "name": "backendcom", "url": "https://github.com/backendcom" },
+  "plugins": [
+    {
+      "name": "backendcom",
+      "source": "./",
+      "description": "Deploy websites to hosting on the platform, run their server commands and set their environment variables, through the platform command-line client."
+    }
+  ]
+}
