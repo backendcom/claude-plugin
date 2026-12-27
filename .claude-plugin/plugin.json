@@ -5,8 +5,9 @@
     "name": "backendcom",
     "url": "https://github.com/backendcom"
   },
-  "homepage": "https://backend.com",
+  "homepage": "https://beta.backend.com",
   "repository": "https://github.com/backendcom/claude-plugin",
+  "license": "Apache-2.0",
   "keywords": [
     "hosting",
     "deploy",
@@ -15,5 +16,5 @@
     "migrate",
     "environment variables"
   ],
-  "version": "0.582.0"
+  "version": "0.583.0"
 }
