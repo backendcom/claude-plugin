@@ -324,7 +324,8 @@ Before running it, tell the person:
   running again afterwards;
 - that a database migration is not undone.
 
-Then run it with `--yes`. A deploy whose `rollback` column is `-` cannot be
+Then run it with `--yes`. A website's newest 5 at most can be undone, each for
+14 days after it was applied. A deploy whose `rollback` column is `-` cannot be
 rolled back; say so and offer to deploy the earlier files again instead.
 
 ## What this cannot do yet
